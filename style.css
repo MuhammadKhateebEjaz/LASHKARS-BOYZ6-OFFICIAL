@@ -2690,3 +2690,24 @@ body.no-scroll {
     object-fit: cover;
     display: block;
 }
+
+
+
+/* NAVBAR PROFILE IMAGE */
+
+.navbar-profile {
+    width: 48px;
+    height: 48px;
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+    border: 2px solid #ff1e1e;
+    box-shadow: 0 0 12px rgba(255, 30, 30, 0.35);
+    flex-shrink: 0;
+}
+
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
