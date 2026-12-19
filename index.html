@@ -59,66 +59,72 @@
 </div>
 
 
+
 <!-- =========================================
-     HEADER
+     RESPONSIVE HEADER / NAVBAR
 ========================================= -->
 
-<a href="#home" class="logo">
+<header class="site-header">
 
-    <div class="logo-image">
-        <img src="photo-1.jpg" alt="My Profile">
-    </div>
+    <div class="header-inner">
 
-    <div class="logo-text">
-        <span>LASHKARS</span>
-        <strong>BOYZ6</strong>
-    </div>
+        <!-- LOGO -->
+        <a href="#home" class="logo">
 
-</a>
+            <img
+                src="photo-1.jpg"
+                alt="LASHKARS BOYZ6"
+                class="navbar-profile"
+            >
 
+            <div class="logo-text">
+                <span>LASHKARS</span>
+                <strong>BOYZ6</strong>
+            </div>
 
+        </a>
+
+        <!-- DESKTOP NAVIGATION -->
         <nav class="desktop-nav">
-
             <a href="#home" class="active">HOME</a>
             <a href="#videos">VIDEOS</a>
             <a href="#social">SOCIAL</a>
             <a href="#photos">PHOTOS</a>
             <a href="#about">ABOUT</a>
             <a href="#contact">CONTACT</a>
-
         </nav>
 
-
+        <!-- CONTACT BUTTON -->
         <a href="#contact" class="header-button">
             CONTACT US
         </a>
 
-
+        <!-- MOBILE MENU BUTTON -->
         <button
             class="menu-button"
             id="menuButton"
+            type="button"
             aria-label="Open Menu"
+            aria-controls="mobileMenu"
+            aria-expanded="false"
         >
             <i class="fa-solid fa-bars"></i>
         </button>
 
     </div>
 
-
-    <!-- Mobile Menu -->
-
+    <!-- MOBILE NAVIGATION -->
     <div class="mobile-menu" id="mobileMenu">
-
         <a href="#home">HOME</a>
         <a href="#videos">VIDEOS</a>
         <a href="#social">SOCIAL</a>
         <a href="#photos">PHOTOS</a>
         <a href="#about">ABOUT</a>
         <a href="#contact">CONTACT</a>
-
     </div>
 
 </header>
+
 
 
 <!-- =========================================
