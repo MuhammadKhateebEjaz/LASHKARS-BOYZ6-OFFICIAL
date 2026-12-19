@@ -2711,3 +2711,216 @@ body.no-scroll {
     align-items: center;
     gap: 10px;
 }
+
+
+
+/* =========================================
+   RESPONSIVE NAVBAR - DESKTOP + MOBILE
+========================================= */
+
+/* PROFILE PHOTO */
+.navbar-profile {
+    width: 58px;
+    height: 58px;
+    min-width: 58px;
+
+    border-radius: 50%;
+    object-fit: cover;
+    object-position: center;
+
+    border: 2px solid #ff1e1e;
+    box-shadow: 0 0 12px rgba(255, 30, 30, 0.35);
+}
+
+/* HEADER */
+.site-header {
+    width: 100%;
+    min-height: 82px;
+}
+
+/* MAIN HEADER ROW */
+.header-inner {
+    width: min(1400px, 94%);
+    min-height: 82px;
+
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+
+    gap: 25px;
+}
+
+/* LOGO */
+.logo {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+
+    min-width: max-content;
+    flex-shrink: 0;
+}
+
+.logo-text {
+    line-height: 1;
+}
+
+.logo-text span {
+    font-size: 21px;
+    font-weight: 900;
+}
+
+.logo-text strong {
+    font-size: 23px;
+    font-weight: 900;
+}
+
+/* DESKTOP LINKS */
+.desktop-nav {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: clamp(15px, 2vw, 30px);
+}
+
+.desktop-nav a {
+    font-size: 13px;
+    font-weight: 800;
+    white-space: nowrap;
+}
+
+/* CONTACT BUTTON */
+.header-button {
+    padding: 13px 22px;
+    font-size: 12px;
+    white-space: nowrap;
+    flex-shrink: 0;
+}
+
+/* MOBILE BUTTON HIDDEN ON DESKTOP */
+.menu-button {
+    display: none;
+}
+
+/* MOBILE MENU HIDDEN BY DEFAULT */
+.mobile-menu {
+    display: none;
+}
+
+
+/* =========================================
+   TABLET + MOBILE
+========================================= */
+
+@media (max-width: 900px) {
+
+    .header-inner {
+        width: 92%;
+        min-height: 74px;
+        gap: 12px;
+    }
+
+    .desktop-nav,
+    .header-button {
+        display: none;
+    }
+
+    .menu-button {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+
+        width: 46px;
+        height: 46px;
+
+        border: 1px solid rgba(255, 255, 255, 0.15);
+        border-radius: 9px;
+
+        background: #111;
+        color: white;
+
+        font-size: 21px;
+        flex-shrink: 0;
+    }
+
+    .navbar-profile {
+        width: 52px;
+        height: 52px;
+        min-width: 52px;
+    }
+
+    .logo-text span {
+        font-size: 18px;
+    }
+
+    .logo-text strong {
+        font-size: 21px;
+    }
+
+    /* MOBILE DROPDOWN */
+    .mobile-menu {
+        display: none;
+
+        width: 100%;
+        padding: 10px 4% 18px;
+
+        background: #080808;
+        border-top: 1px solid rgba(255,255,255,0.1);
+    }
+
+    .mobile-menu.open {
+        display: block;
+    }
+
+    .mobile-menu a {
+        display: block;
+        padding: 15px 12px;
+
+        color: white;
+        font-size: 14px;
+        font-weight: 800;
+
+        border-bottom: 1px solid rgba(255,255,255,0.08);
+    }
+
+    .mobile-menu a:hover {
+        color: #ff1e1e;
+    }
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media (max-width: 480px) {
+
+    .header-inner {
+        min-height: 68px;
+    }
+
+    .navbar-profile {
+        width: 46px;
+        height: 46px;
+        min-width: 46px;
+    }
+
+    .logo {
+        gap: 9px;
+    }
+
+    .logo-text span {
+        font-size: 16px;
+    }
+
+    .logo-text strong {
+        font-size: 19px;
+    }
+
+    .menu-button {
+        width: 42px;
+        height: 42px;
+        font-size: 19px;
+    }
+
+}
